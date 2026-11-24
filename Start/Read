@@ -1,0 +1,6 @@
+mkdir genome
+wget -nc -O genome/genome.fna.gz 
+gzip -d -f genome/genome.fna.gz
+head -20 genome/genome.fna
+tail genome/genome.fna
+
