@@ -12,5 +12,5 @@ venv.bak/
 
 fastq/qc/
 fastq/
-multiqc*
-
+multiqc*/
+trimmed/
