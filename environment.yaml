@@ -14,3 +14,5 @@ dependencies:
   - numpy=1.26.4=py312heda63a1_0
   - smmap=5.0.0=pyhd8ed1ab_0
   - ipykernel=6.29.5=pyh3099207_0
+  - pydeseq2=0.4.10=pyhdfd78af_0
+  
