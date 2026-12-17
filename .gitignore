@@ -15,3 +15,5 @@ fastq/qc/
 fastq/
 multiqc*/
 trimmed/
+genome_exploration*/
+
