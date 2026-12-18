@@ -16,4 +16,8 @@ fastq/
 multiqc*/
 trimmed/
 genome_exploration*/
+Alignment/alignment*/
+Alignment/Alignment*/
+Alignment/star
+
 
